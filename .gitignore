@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+env_*/
+.venv/
+
+# IDE settings (optional)
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Model files? Actually we DO want to keep the .pkl files because they are small.
+# But if you want to ignore them (not recommended), uncomment next line:
+# *.pkl
